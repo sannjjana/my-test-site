@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My first live website</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="card">
+    <p class="badge">🚀 Live on GitHub Pages</p>
+    <h1>Hello, world!</h1>
+    <p class="lead">If you can read this on a public URL, the website made it from a GitHub repository to the internet.</p>
+
+    <section class="steps">
+      <h2>How this page got here</h2>
+      <ol>
+        <li><strong>Write</strong> the files: <code>index.html</code> and <code>style.css</code>.</li>
+        <li><strong>Push</strong> them to a GitHub repository.</li>
+        <li><strong>Turn on</strong> GitHub Pages in the repository settings.</li>
+        <li><strong>Visit</strong> the link GitHub gives you.</li>
+      </ol>
+    </section>
+
+    <button id="btn" type="button">Click me to check JavaScript works</button>
+    <p id="msg" class="msg" aria-live="polite"></p>
+  </main>
+
+  <footer>Last updated: <span id="updated">December 2026</span></footer>
+
+  <script>
+    let clicks = 0;
+    document.getElementById('btn').addEventListener('click', () => {
+      clicks++;
+      document.getElementById('msg').textContent =
+        `JavaScript is working. You've clicked ${clicks} time${clicks === 1 ? '' : 's'}.`;
+    });
+  </script>
+</body>
+</html>
